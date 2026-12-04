@@ -1,0 +1,13 @@
+{
+  "name": "sneak-before-stealing",
+  "version-string": "1.1.2",
+  "builtin-baseline": "ec48c11eae9448c8c6e7739d93e06fa2433aa95f",
+  "dependencies": [
+    "fmt",
+    "spdlog",
+    "directxtk",
+    "directxmath",
+    "rapidcsv",
+    "xbyak"
+  ]
+}

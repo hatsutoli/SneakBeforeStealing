@@ -1,0 +1,40 @@
+{
+  "exact": 943,
+  "lineEndingsOnly": 2712,
+  "missing": [
+    "dependencies/CommonLibSSE-NG/cmake/toolchain-linux-clangcl.cmake",
+    "dependencies/CommonLibSSE-NG/examples/linux-cross-compile/custom-triplets/x64-windows-clangcl.cmake",
+    "dependencies/CommonLibSSE-NG/cmake/testlist.cmake",
+    "dependencies/CommonLibSSE-NG/examples/linux-cross-compile/custom-ports/directxtk/portfile.cmake",
+    "dependencies/CommonLibSSE-NG/cmake/sourcelist.cmake",
+    "dependencies/CommonLibSSE-NG/cmake/CommonLibSSE.cmake",
+    "dependencies/CommonLibSSE-NG/cmake/Prebuilt.cmake"
+  ],
+  "otherDifferences": [
+    "dependencies/directxtk/.github/workflows/vcpkg.yml",
+    "dependencies/directxtk/.github/workflows/codeql.yml",
+    "dependencies/directxtk/.github/workflows/lint.yml",
+    "dependencies/directxtk/.github/workflows/msbuild.yml",
+    "previous/1.0.0/CMakeLists.txt",
+    "dependencies/directxtk/.github/workflows/main.yml",
+    "SneakBeforeStealing/CMakeLists.txt",
+    "previous/1.1.0/src/main.cpp",
+    "dependencies/directxtk/.github/workflows/uwp.yml",
+    "previous/1.1.1/src/main.cpp",
+    "previous/1.1.1/tests.cpp",
+    "previous/1.1.1/BUILD.md",
+    "dependencies/directxtk/.github/workflows/test.yml",
+    "previous/1.1.1/CMakeLists.txt",
+    "SneakBeforeStealing/tests.cpp",
+    "previous/1.1.0/CMakeLists.txt",
+    "previous/1.0.0/src/main.cpp",
+    "dependencies/directxtk/.github/workflows/arm64bvt.yml",
+    "SneakBeforeStealing/BUILD.md",
+    "SneakBeforeStealing/src/main.cpp",
+    "dependencies/directxtk/.github/workflows/msvc.yml",
+    "dependencies/directxtk/.github/workflows/arm64.yml",
+    "previous/1.1.0/BUILD.md",
+    "previous/1.0.0/BUILD.md",
+    "dependencies/directxtk/.github/workflows/win10.yml"
+  ]
+}

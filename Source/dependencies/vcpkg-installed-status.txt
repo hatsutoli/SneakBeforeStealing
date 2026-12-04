@@ -1,0 +1,121 @@
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: ef5f655a23b716b2ee52f6083166d95f2a2019143ce25039f3533fbe2119bbe0
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: 84c89d81cce19ec2237ff0f01976e7a416fa4029e868811a72944ff8f2b950cc
+Status: install ok installed
+
+Package: directxmath
+Version: 2025-04-03
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: 93a14ac11e28c38690b1a2a14d6c8bced7f89ee3bfe9baa13aac2ea886ad596f
+Description: DirectXMath SIMD C++ math library
+Status: install ok installed
+
+Package: directxtex
+Version: 2025-10-27
+Depends: directxmath, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: d3be449ce9b72be384460d3d0683a83396583181d7d3140a71936d32a8c0b5f7
+Description: DirectXTex texture processing library
+Default-Features: dx11
+Status: install ok installed
+
+Package: directxtex
+Feature: dx11
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Description: Build with DirectX11 support
+Status: install ok installed
+
+Package: directxtk
+Version: 2025-10-27
+Depends: directxmath, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: 5e0b855bc41f0ae437054cd9c8390f9565828cd6369daa8aae91c0710af598d7
+Description: A collection of helper classes for writing DirectX 11.x code in C++.
+Status: install ok installed
+
+Package: fmt
+Version: 12.1.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: 18f744a8a9baa345fd9d7c38bbb75c8cf5c2f194e8f04afe2aeed5be86352fb6
+Description: {fmt} is an open-source formatting library providing a fast and safe alternative to C stdio and C++ iostreams.
+Status: install ok installed
+
+Package: jsoncpp
+Version: 1.9.6
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: 64253a72ff0501629048c9545a84ce9f5a6f4c67cc8830bbd6f87b074ee78afc
+Description: JsonCpp is a C++ library that allows manipulating JSON values, including serialization and deserialization to and from strings. It can also preserve existing comment in unserialization/serialization steps, making it a convenient format to store user input files.
+Status: install ok installed
+
+Package: nlohmann-json
+Version: 3.12.0
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: 97af03413407ab13cc03e702aaef96c26c513e5560c4c01de2540eca05ac3d96
+Description: JSON for Modern C++
+Status: install ok installed
+
+Package: rapidcsv
+Version: 8.90
+Depends: vcpkg-cmake
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: c7c83014e62627e6e9d28bc3d00b1ad27f66299460f72aac15bb931c62b33f69
+Description: Rapidcsv is a C++ header-only library for CSV parsing.
+Status: install ok installed
+
+Package: simpleini
+Version: 4.25
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: ed223aa82b9c5b3da2ac76f730b0dcc99ad2df2d02d386706452a9c4d5f75aa7
+Description: Cross-platform C++ library providing a simple API to read and write INI-style configuration files
+Status: install ok installed
+
+Package: spdlog
+Version: 1.16.0
+Depends: fmt, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: 932501371fe44ba759f95e8f40f41a067108a98d28dd24ff5ddbe36e0122a7d1
+Description: Very fast, header-only/compiled, C++ logging library.
+Status: install ok installed
+
+Package: toml11
+Version: 4.4.0
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: e3e1305dc88b0237ead2e7e9ad38549d01b0ee24b59c336768ec6bb1b3fba60c
+Description: A C++11 header-only toml parser/encoder depending only on C++ standard library.
+Status: install ok installed
+
+Package: xbyak
+Version: 7.28
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows-static-md
+Multi-Arch: same
+Abi: f0fae2f0af8faca3d3b1e7c9047c93075bf5c75eb6f8f31543bee7ea8ad3e7ce
+Description: Xbyak is a JIT assembler for x86(IA-32)/x64(AMD64, x86-64).
+Status: install ok installed
+

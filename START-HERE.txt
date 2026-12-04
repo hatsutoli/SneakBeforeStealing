@@ -1,0 +1,53 @@
+Sneak Before Stealing 1.1.2 - Source and Release
+整理日 / Packaged: 2026-12-04 (Japan)
+
+このZIPはDLLと対応ソースを一緒に確認するための配布物です。
+SKSE/Plugins/ : リリースDLLと初期設定INI
+Source/SneakBeforeStealing/ : 現行1.1.2のソース、ビルド手順、テスト
+Source/dependencies/ : 依存ソースとライセンス、バージョン記録
+Source/previous/ : 過去版ソース（現行DLLのソースではありません）
+licenses/ : 第三者ライセンス
+SOURCE-SHA256.txt : 従来のソースハッシュ記録（変更せず保持）
+PACKAGE-SHA256.txt : 今回のZIPに収録した全ファイルのSHA-256（自身を除く）
+verification/ : 今回の比較結果
+
+確認できたこと
+・収録DLLは、今回指定されたMO2内のDLLとSHA-256が一致。
+・DLL SHA-256:
+  9b0aa809260866ad64cee651ac7406199b5bf8127159c2ad6b56ace0f5b90561
+・houseCARLで読み取ったDLLメタデータはバージョン1.1.2。
+・以前の出力に残っていた配布元データのソース3,687ファイルが、
+  MO2内の既存SOURCE-SHA256.txtとすべて一致。
+・元のダウンロードZIPにはDLLがなく、同記録に対して943ファイルが完全一致、
+  2,712ファイルがLF→CRLF変換で一致、7ファイルが欠落、25ファイルにその他の差があった。
+  欠落と差分のパスはverification/downloaded-source-comparison.jsonに記録。
+・本パッケージにはハッシュ記録と一致する以前の配布元データを収録。
+  プラグインのソース、DLL、依存ソースは今回書き換えていません。
+
+確認の限界
+既存の記録との一致は、ソースからDLLを再ビルドして同一バイナリになることの証明ではありません。
+今回、再ビルド、DLLの実行、ゲーム内テストはしていません。
+Dwemer Modsが参照した公開リリースのDLLは取得・比較していません。
+画像の表示は「公開済みリリースとの一致を確認できず未検証」という内容で、
+ソースが誤っていること自体を断定するものではありません。
+このZIPの作成だけで外部サービスの検証表示が解除される保証はありません。
+
+公開するとき
+GitHubの固定バージョンタグ（例 v1.1.2）とReleaseで、このDLLを含む配布物と
+対応ソースを同じバージョンに結び付け、DLLのSHA-256を説明に記載すると照合しやすくなります。
+GitHubの自動生成Source code ZIPは追跡されていないファイルを含みません。
+今回欠けていたCMakeファイルもリポジトリへ収録する場合は、ignore設定と追跡対象を確認してください。
+本作業ではGitHubへのアップロードや公開設定の変更は行っていません。
+
+導入
+MODマネージャー用のルート構造です。ゲーム実行に必要なのはSKSE/Plugins以下です。
+Sourceは開発・検証用です。更新時に設定を維持する場合は既存INIを残してください。
+詳しい導入・ライセンスはREADME-ja.txt / README.txt / LICENSE.txtを参照。
+
+English
+This archive contains the existing 1.1.2 release DLL, default INI, complete source
+snapshot, build instructions, dependency sources and license notices.
+The DLL is byte-identical to the user-specified installed DLL. All 3,687 source
+files match the pre-existing source hash manifest. No rebuild or runtime test was
+performed during this packaging task. The public release used by Dwemer Mods was
+not fetched, and its verification status is not guaranteed by this archive.

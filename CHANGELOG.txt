@@ -1,0 +1,15 @@
+1.1.2
+- Fixed GOG 1.6.1179 being rejected by the SKSE plugin compatibility check.
+- Corrected the GOG runtime's store identifier in the plugin manifest and runtime gates.
+- Unified Query and Load runtime validation so both use the same supported-version definitions.
+- Added regression tests using GOG's actual packed runtime value (0x010649B1),
+  the SKSE exact-version manifest check, and wrong-store/unsupported-version rejection.
+- Preserved all theft-prevention, warning, language and INI settings behavior.
+
+Update: exit the game, replace the old SneakBeforeStealing.dll, and keep your existing INI.
+No settings reset, save changes, or additional dependencies are required.
+GOG still requires versionlib-1-6-1179-0.bin. Do not rename it to end in -1.bin.
+
+日本語：GOG版1.6.1179でDLLのロードが拒否される不具合を修正しました。
+SKSEのGOG識別子の取り扱いを訂正し、対応宣言・Query・Loadの判定を揃えています。
+既存INIを残してDLLを置き換えてください。従来の機能・設定形式は維持しています。

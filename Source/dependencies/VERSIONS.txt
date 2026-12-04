@@ -1,0 +1,12 @@
+CommonLibSSE-NG: alandtse/CommonLibSSE-NG ng, commit 7a60f4de794095d7b0f8928d1b930a52e9a7da83
+Local change: include/RE/N/NativeLatentFunction.h, included in this snapshot;
+the accompanying patch records the difference. The plugin registers no native
+Papyrus functions and does not instantiate this template.
+CommonLib build configuration: SE=ON, AE=ON, VR=OFF, BUILD_TESTS=OFF,
+SKSE_SUPPORT_PATCH_SAFETY=OFF, REX INI/JSON/TOML=OFF, Release /MD.
+fmt 12.1.0; spdlog 1.16.0; DirectXTK 2025-10-27;
+DirectXMath 2025-04-03; rapidcsv 8.90; xbyak 7.28.
+The dependency directories are the vcpkg .clean source trees used locally,
+including vcpkg-applied patches. Relevant port recipes are in vcpkg-ports.
+vcpkg baseline: ec48c11eae9448c8c6e7739d93e06fa2433aa95f.
+No SKSE runtime DLL, Address Library database or game binary is distributed.

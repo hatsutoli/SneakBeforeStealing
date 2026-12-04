@@ -1,0 +1,45 @@
+BUILDING THE INCLUDED CORRESPONDING SOURCE
+
+The plugin source is in SneakBeforeStealing/.
+The exact CommonLibSSE-NG snapshot is in dependencies/CommonLibSSE-NG/.
+Other dependency source trees and their licenses are in dependencies/.
+
+Tools: x64 MSVC with C++23 support (the release used 19.52.37029), Windows SDK,
+CMake >=3.25, Ninja, Git and vcpkg. These general development tools are not
+bundled as binaries. No Skyrim installation is needed to compile the DLL.
+
+In an x64 Visual Studio developer command prompt, from Source/SneakBeforeStealing:
+
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=C:/dev/vcpkg/scripts/buildsystems/vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows-static-md
+cmake --build build --target SneakBeforeStealing
+
+Replace C:/dev/vcpkg with your own vcpkg checkout. The vcpkg manifest pins the
+baseline and dependencies. The bundled CommonLib source is selected by default,
+its automatic prebuilt fetch is disabled, and the patch-safety option is disabled
+to match the release's CommonLib configuration. VR and CommonLib tests are off.
+Do not use a different CommonLib revision's headers with an old static library.
+
+The direct-MSVC build used for the release is also provided as build-msvc.cmd.
+For that route, first build CommonLib from the bundled snapshot, then set
+COMMONLIB_SOURCE to that snapshot, COMMONLIB_PREBUILT_LIB to the resulting
+Release /MD CommonLibSSE.lib, and DEPENDENCY_PREFIX to the matching installed
+x64-windows-static-md dependencies. Run build-msvc.cmd, or build-msvc.cmd test.
+
+The corresponding fmt/spdlog/DirectXTK/DirectXMath/rapidcsv/xbyak sources are
+included even though vcpkg can acquire the same versions. The bundled port recipes
+record build options/patches. See dependencies/VERSIONS.txt and the installed-status
+record for the exact release dependency versions. The source trees already carry
+the local vcpkg patches. Copyright and license notices must be retained.
+
+For CMake tests use -DSBS_BUILD_TESTS=ON and build/run SBSRegressionTests.
+For the lightweight DLL metadata/runtime-gate tests, compile loader-tests.cpp
+and pass the absolute plugin DLL path as its only command-line argument.
+
+The licensing/source-packaging correction adds notices and build defaults only;
+the supplied gameplay DLL is unchanged from 1.1.2. Legal headers do not alter its
+program logic. Historical plugin sources are in previous/ and share the dependency
+snapshot used by these releases. NativeLatentFunction.h's local difference is
+recorded in dependencies/CommonLib-local-changes.patch and included in the tree.
+
+Install only the DLL and your preferred INI under Data/SKSE/Plugins to use the mod.
+No build output is automatically copied to Skyrim or Mod Organizer 2.
